@@ -1,3 +1,6 @@
+# Project Structure
+
+```text
 alcovia-tools/
 ├── app/
 │   ├── __init__.py
@@ -25,3 +28,4 @@ alcovia-tools/
 ├── requirements.txt
 ├── README.md
 └── PLAN.md
+```
