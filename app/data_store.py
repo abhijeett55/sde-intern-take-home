@@ -88,7 +88,7 @@ class Store:
         out = []
         for row in rows:
             record = dict(row)
-            record["student_id"] = norm_id(record["student_id"])  # "st003" -> "ST003"
+            record["student_id"] = norm_id(record["student_id"])
             parsed = parse_date(record["date"])  # handles DD/MM/YYYY
             record["date_obj"] = parsed
             record["date"] = parsed.isoformat()
