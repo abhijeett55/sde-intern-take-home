@@ -8,7 +8,9 @@ from zoneinfo import ZoneInfo
 IST = ZoneInfo("Asia/Kolkata")
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
-ACTIONS_LOG = ROOT / "actions_log.jsonl"
+
+# ACTIONS_LOG = ROOT / "actions_log.jsonl"
+ACTIONS_LOG = Path("/tmp/actions_log.jsonl")
 
 DATE_FORMATS = ("%Y-%m-%d", "%d/%m/%Y")
 
